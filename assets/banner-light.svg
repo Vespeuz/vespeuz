@@ -1,0 +1,35 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 372" width="1200" height="372" role="img" aria-labelledby="t d">
+  <title id="t">vespeuz — Web &amp; 3D developer</title>
+  <desc id="d">Wordmark reading vespeuz, with the line: Web and 3D developer building interactive tools and experimental web apps.</desc>
+
+  <rect width="1200" height="372" fill="#F2EFE6"/>
+
+  <!-- masthead -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" letter-spacing="2.4" fill="#121212" opacity="0.78">
+    <text x="56" y="52">VESPEUZ — PORTFOLIO</text>
+    <text x="1144" y="52" text-anchor="end">WEB / 3D / INTERACTIVE</text>
+  </g>
+  <line x1="56" y1="70" x2="1144" y2="70" stroke="#121212" stroke-width="1.5"/>
+
+  <!-- wordmark -->
+  <text x="44" y="214" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="222" letter-spacing="-8" fill="#121212">vespeuz</text>
+
+  <!-- accent asterisk -->
+  <g transform="translate(1072 156)" stroke="#FF4A1C" stroke-width="22" stroke-linecap="round">
+    <line y1="-56" y2="56"/>
+    <line x1="-56" x2="56"/>
+    <line x1="-40" y1="-40" x2="40" y2="40"/>
+    <line x1="-40" y1="40" x2="40" y2="-40"/>
+  </g>
+
+  <!-- tagline -->
+  <text x="56" y="302" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="500" fill="#121212">Web &amp; 3D developer building interactive tools and experimental web apps.</text>
+
+  <line x1="56" y1="326" x2="1144" y2="326" stroke="#121212" stroke-width="1.5"/>
+
+  <!-- folio -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="2.2" fill="#121212" opacity="0.78">
+    <text x="56" y="352">GRAPHICS · GAMES · WEB3 · TOOLS</text>
+    <text x="1144" y="352" text-anchor="end">GITHUB.COM/VESPEUZ</text>
+  </g>
+</svg>
