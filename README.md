@@ -13,4 +13,12 @@ Web & 3D developer. Interested in graphics, web3 stuff, and shipping things that
 - **[metadata-stripor](https://github.com/Vespeuz/metadata-stripor)** — strips EXIF/IPTC/XMP metadata from images in bulk. FastAPI + Pillow, runs locally.
 - **[ERC721 Collection](https://github.com/Vespeuz/ERC721)** — ERC721A contracts, Hardhat CLI, and a React minting dapp. TypeScript + Solidity.
 
+## Contribution graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vespeuz/vespeuz/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vespeuz/vespeuz/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Vespeuz/vespeuz/output/github-contribution-grid-snake.svg" />
+</picture>
+
 
